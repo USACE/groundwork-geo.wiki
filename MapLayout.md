@@ -14,3 +14,22 @@ Typically you would use the [[HorizontalToolbar]] as the base for a custom toolb
 | `leftSidebar` | `null` | A React component that will sit to the left of the map canvas, rather than overlay the map, components in the left Sidebar will resize the map canvas as they change width. |
 
 #### Example
+
+To actually create a map on the page, provide the [[Globe]] component as the child to MapLayout.
+
+```
+<MapLayout leftSidebar={<LeftSidebar />} topToolbar={<TopToolbar />}>
+  <Globe
+    onMount={handleGlobeMount}
+    initialPosition={{
+      lon: -94.566709,
+      lat: 39.08714,
+      height: 10000,
+      heading: 0,
+      pitch: -90,
+      roll: 0,
+    }}
+    layers={layers}
+  />
+</MapLayout>
+```
