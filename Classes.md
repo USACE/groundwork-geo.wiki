@@ -9,9 +9,6 @@ These classes provide some useful ways to create and manage layers on the map wi
 Layer is the base class used for all layer types, not typically used outside of internal use, but if you need to create a custom layer type you can import it and extend it.
 
 
-***
-
-
 ### GeoJSON Layer
 
 `import { GeojsonLayer } from "@usace/groundwork-geo"`
