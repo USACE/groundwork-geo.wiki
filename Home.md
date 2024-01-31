@@ -11,7 +11,7 @@ npm install @usace/groundwork-geo
 ## Add a globe to your site
 
 ```
-import { [[MapLayout]], Globe } from "@usace/groundwork-geo"
+import { MapLayout, Globe } from "@usace/groundwork-geo"
 
 function App() {
   const handleGlobeMount = (viewer) => {
@@ -39,3 +39,4 @@ function App() {
 export default App;
 ```
 
+Read up on the [[MapLayout]] and [[Globe]] components to get an idea of the different props they expose.
