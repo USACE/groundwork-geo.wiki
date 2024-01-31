@@ -7,3 +7,35 @@ Install the library from NPM:
 ```
 npm install @usace/groundwork-geo
 ```
+
+## Add a globe to your site
+
+```
+import { [[MapLayout]], Globe } from "@usace/groundwork-geo"
+
+function App() {
+  const handleGlobeMount = (viewer) => {
+    console.log("viewer mounted", viewer);
+  };
+
+  return (
+    <div style={{ width: "100vh", height: "100vh", position: "relative">
+      <MapLayout>
+        <Globe
+          initialPosition={{
+            lon: -94.566709,
+            lat: 39.08714,
+            height: 10000,
+            heading: 0,
+            pitch: -90,
+            roll: 0,
+          }}
+        />
+      </MapLayout>
+    </div>
+  );
+}
+
+export default App;
+```
+
