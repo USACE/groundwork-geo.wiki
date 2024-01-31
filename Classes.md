@@ -11,7 +11,6 @@ Layer is the base class used for all layer types, not typically used outside of 
 The layer class handles options shared by all of the layer types:
 
 **Base Options**
-```
 | Option | Default Value | Description |
 | --- | --- | --- |
 | `id` | `undefined` | A unique identifier for the layer, should be unique per map canvas. |
@@ -21,7 +20,6 @@ The layer class handles options shared by all of the layer types:
 | `toggleable` | `true` | Allow users to toggle the layer on and off when using the layer tree. |
 | `viewer` | `null` | A reference to a Cesium viewer object, if supplied the layer will be added to the map by default, otherwise the layer can be added at a later time. |
 | `visible` | `true` | Default visibility of the layer on the map. |
-```
 
 ### GeoJSON Layer
 
