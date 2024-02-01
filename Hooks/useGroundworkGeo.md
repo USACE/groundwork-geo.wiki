@@ -9,8 +9,11 @@ At this point the hook must be used by a component rendered beneith a MapLayout 
 The hook returns an object with the following keys:
 
 **viewer** - access to the Cesium.Viewer object
+
 **flyTo** - fly to a [[Position]]
+
 **zoomIn** - zoom in by one step
+
 **zoomOut** - zoom out by one step
 
 #### Usage Example
