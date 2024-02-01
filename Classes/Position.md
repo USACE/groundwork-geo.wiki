@@ -17,6 +17,6 @@ Position is a utility class for representing and validating a camera position in
 
 #### Methods
 
-**isValid()**
+**isValid()** -> {boolean}
 
 Runs a quick validity check on the position, Could have been implemented as a static method, but wasn't... so you call it on the instance of a Position, not from the Position class itself.

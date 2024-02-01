@@ -1,3 +1,5 @@
+## Components
+
 ## Classes
 
 - [[Layer|Layer]]
@@ -5,7 +7,5 @@
   - [[XYZTileLayer|XYZTileLayer]]
 - [[LayerGroup]]
 - [[Position]]
-
-## Components
 
 ## Tools
