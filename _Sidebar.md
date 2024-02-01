@@ -18,6 +18,7 @@ Toolbar Stuff
 Sidebar Stuff
 
 - [[Sidebar]]
+- [[SidebarButton]]
 - [[Panel]]
 - [[Treeview]]
 
