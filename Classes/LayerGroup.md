@@ -37,9 +37,13 @@ Removes the [[Layer]] from the `children` array and removes it from the map.
 
 Show all children of the group on the map.
 
+---
+
 **hide()**
 
 Hide all children of the group on the map.
+
+---
 
 **toggle()**
 
