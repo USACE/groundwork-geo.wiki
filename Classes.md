@@ -21,13 +21,28 @@ The layer class handles options shared by all of the layer types:
 | `viewer` | Cesium.Viewer | `null` | A reference to a Cesium viewer object, if supplied the layer will be added to the map by default, otherwise the layer can be added at a later time. |
 | `visible` | boolean | `true` | Default visibility of the layer on the map. |
 
-**Methods**
-| Method | Description |
-| --- | --- |
-| show |
-| hide |
-| toggle |
-|
+#### Methods
+**show()**
+
+Make the layer visible on the map.
+
+***
+
+**hide()**
+
+Remove the layer from the map.
+
+***
+
+**toggle(callback)**
+
+Toggle the current visibility of the layer, i.e. visible -> hidden and hidden -> visible with an optional callback function that will be called with the resulting visibility value as a boolean.
+
+| Arg | Type | Description
+| --- | --- | --- |
+| `callback` | function | (optional) callback to be called after the visibility has been changed.  Will be called with the boolean value of the current visibility state of the layer. |
+
+*** 
 
 ### GeoJSON Layer (extends Layer)
 
