@@ -16,7 +16,7 @@ Each Sidebar tool must meet a certain format, see the tools section below for mo
 
 ### Sidebar Tools
 
-Sidebar tools are a composite of two React.Components and an identifier. The sidebar is meant to manage tools that have a more complex UI than a simple button can handle or that can fit in a toolbar. Typically these will be a button with an icon and a panel with the UI content.
+Sidebar tools are a composite of two React.Components and an identifier. The sidebar is meant to manage tools that have a more complex interaction pattern than a simple button can handle or that can fit in a toolbar. Typically these will be a button with an icon and a panel with the UI content.
 
 Sidebar tools must be objects with the following structure:
 
@@ -31,9 +31,7 @@ const sidebarTool = {
 For example, the LayerTree tool source looks like this:
 
 ```
-import { SidebarButton } from "../components/ActivityBar";
-import { Panel } from "../components/Panel";
-import Treeview from "../components/treeview/Treeview";
+import { SidebarButton, Panel, Treeview } from "@usace/groundwork-geo";
 import { VscLayers } from "react-icons/vsc";
 import { useConnect } from "redux-bundler-hook";
 
@@ -64,4 +62,4 @@ export { LayerTreeButton, LayerTreePanel, LayerTree };
 export default LayerTree;
 ```
 
-The Sidebar Button should contain an icon with a size of 32 pixels, this can be adjusted, but each sidebar button should have the same size set.
+The Sidebar Button should contain an icon with a size of 32 pixels, this can be adjusted, but each sidebar button should have the same size set. The [React Icons](https://react-icons.github.io/react-icons/) library is a great source of icons from many sources, and we are maintaining a map-specific icon libarary as part of the corpsmap team on NPM at `@corpsmap/map-icons-react`.
