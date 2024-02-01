@@ -1,8 +1,8 @@
-## Layers
+# Layers
 
 These classes provide some useful ways to create and manage layers on the map with a more uniform API than the native Cesium objects.
 
-### Layer
+## `class` - Layer
 
 `import { Layer } from "@usace/groundwork-geo"`
 
@@ -10,7 +10,8 @@ Layer is the base class used for all layer types, not typically used outside of 
 
 The layer class handles options shared by all of the layer types:
 
-**Base Options**
+#### Base Options
+
 | Name | Type | Default Value | Description |
 | --- | --- | --- | --- |
 | `id` | string  | `undefined` | A unique identifier for the layer, should be unique per map canvas. |
@@ -44,7 +45,7 @@ Toggle the current visibility of the layer, i.e. visible -> hidden and hidden ->
 
 *** 
 
-### GeoJSON Layer (extends Layer)
+## `class GeojsonLayer extends Layer`
 
 `import { GeojsonLayer } from "@usace/groundwork-geo"`
 
