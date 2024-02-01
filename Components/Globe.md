@@ -1,4 +1,4 @@
-## `component` Globe [source](https://github.com/USACE/groundwork-geo/blob/main/lib/components/Globe.jsx)
+## `component` Globe <span align="right">[source](https://github.com/USACE/groundwork-geo/blob/main/lib/components/Globe.jsx)</span>
 
 Globe renders the DOM element that will be handed to the Cesium library to own for adding the globe to the page.
 
