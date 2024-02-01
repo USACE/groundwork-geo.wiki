@@ -1,11 +1,15 @@
 ## Components
 
+- [[FlexRow]]
+
 ## Classes
 
-- [[Layer|Layer]]
-  - [[GeojsonLayer|GeojsonLayer]]
-  - [[XYZTileLayer|XYZTileLayer]]
+- [[Layer]]
+  - [[GeojsonLayer]]
+  - [[XYZTileLayer]]
 - [[LayerGroup]]
 - [[Position]]
 
 ## Tools
+
+## Theming

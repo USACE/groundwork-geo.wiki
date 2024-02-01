@@ -1,6 +1,6 @@
 ## `class` Position
 
-`import { Position } from "@usace/groundwork-geo"`
+`import { Position } from "@usace/groundwork-geo";`
 
 Position is a utility class for representing and validating a camera position in a format that Cesium and Groundwork know how to work with.
 

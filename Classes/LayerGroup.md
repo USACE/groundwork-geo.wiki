@@ -2,7 +2,7 @@
 
 Not an actual layer type, but gives you the ability to group layers and manage visibility at the group level, useful for adding layers when using the [[LayerTree]].
 
-`import { LayerGroup } from "@usace/groundwork-geo"`
+`import { LayerGroup } from "@usace/groundwork-geo";`
 
 **new LayerGroup(options)**
 

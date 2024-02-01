@@ -2,7 +2,7 @@ Classes extending `Layer` provide some useful ways to create and manage layers o
 
 ## `class` - Layer
 
-`import { Layer } from "@usace/groundwork-geo"`
+`import { Layer } from "@usace/groundwork-geo";`
 
 Layer is the base class used for all layer types, not typically used outside of internal use, but if you need to create a custom layer type you can import it and extend it.
 

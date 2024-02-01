@@ -1,6 +1,6 @@
 ## `class` XYZTileLayer extends [[Layer]]
 
-`import { XYZTileLayer } from "@usace/groundwork-geo"`
+`import { XYZTileLayer } from "@usace/groundwork-geo";`
 
 **new XYZTileLayer(options)**
 

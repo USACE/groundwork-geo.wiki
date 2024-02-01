@@ -1,6 +1,6 @@
 ## `class` GeojsonLayer extends [[Layer]]
 
-`import { GeojsonLayer } from "@usace/groundwork-geo"`
+`import { GeojsonLayer } from "@usace/groundwork-geo";`
 
 **new GeojsonLayer(options)**
 
