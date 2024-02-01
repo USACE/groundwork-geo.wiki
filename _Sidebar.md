@@ -1,7 +1,7 @@
 ## Classes
- [[GeojsonLayer|GeojsonLayer]]
- [[Layer|Layer]]
- [[XYZTileLayer|XYZTileLayer]]
+- [[GeojsonLayer|GeojsonLayer]]
+- [[Layer|Layer]]
+- [[XYZTileLayer|XYZTileLayer]]
 
 ## Components
 
