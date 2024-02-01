@@ -1,6 +1,4 @@
-# Layers
-
-These classes provide some useful ways to create and manage layers on the map with a more uniform API than the native Cesium objects.
+Classes extending `Layer` provide some useful ways to create and manage layers on the map with a more uniform API than the native Cesium objects.
 
 ## `class` - Layer
 
