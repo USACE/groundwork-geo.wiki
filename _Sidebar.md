@@ -2,6 +2,8 @@
 
 - [[FlexRow]]
 
+- [[Globe]]
+
 ## Classes
 
 - [[Layer]]
