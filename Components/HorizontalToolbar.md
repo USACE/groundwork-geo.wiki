@@ -6,7 +6,7 @@ Use to wrap Groundwork or custom tools that you want to add to a toolbar on the 
 
 `import { HorizontalToolbar } from @usace/groundwork-geo;`
 
-### Props
+#### Props
 
 | Name             | Type   | Default | Description                                                                                                    |
 | ---------------- | ------ | ------- | -------------------------------------------------------------------------------------------------------------- |

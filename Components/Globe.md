@@ -6,7 +6,7 @@ The resulting element is absolutely positioned snapping each side to 0, which me
 
 `import { Globe } from @usace/groundwork-geo;`
 
-### Props
+#### Props
 
 | Name              | Type                            | Default     | Description                                                                                                                                                                                                        |
 | ----------------- | ------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

@@ -4,7 +4,7 @@ ComponentName does...
 
 `import { ComponentName } from @usace/groundwork-geo;`
 
-### Props
+#### Props
 
 | Name | Type | Default | Description |
 | ---- | ---- | ------- | ----------- |

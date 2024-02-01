@@ -4,7 +4,7 @@ FlexRow adds an absolutely positioned div that is set to the full width of it's 
 
 `import { FlexRow } from @usace/groundwork-geo;`
 
-### Props
+#### Props
 
 | Name       | Type    | Default | Description                                                        |
 | ---------- | ------- | ------- | ------------------------------------------------------------------ |
