@@ -1,4 +1,4 @@
-## `component` ComponentName
+## `component` ComponentName [source](https://github.com/USACE/groundwork-geo/blob/main/lib/components/ComponentName.jsx)
 
 ComponentName does...
 
