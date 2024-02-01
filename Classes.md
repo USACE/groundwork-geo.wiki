@@ -11,26 +11,34 @@ Layer is the base class used for all layer types, not typically used outside of 
 The layer class handles options shared by all of the layer types:
 
 **Base Options**
-| Option | Default Value | Description |
-| --- | --- | --- |
-| `id` | `undefined` | A unique identifier for the layer, should be unique per map canvas. |
-| `icon` | `null` | A React component icon that will be rendered in the tree next to the layer name if present, and using the layer tree component. |
-| `name` | `""` | The name of the layer shown to the user when exposed via the tree view UI. |
-| `opacity` | `1` | Default opacity of the layer values 0 to 1. |
-| `toggleable` | `true` | Allow users to toggle the layer on and off when using the layer tree. |
-| `viewer` | `null` | A reference to a Cesium viewer object, if supplied the layer will be added to the map by default, otherwise the layer can be added at a later time. |
-| `visible` | `true` | Default visibility of the layer on the map. |
+| Name | Type | Default Value | Description |
+| --- | --- | --- | --- |
+| `id` | string  | `undefined` | A unique identifier for the layer, should be unique per map canvas. |
+| `icon` | React.Component | `null` | A React component icon that will be rendered in the tree next to the layer name if present, and using the layer tree component. |
+| `name` | string | `""` | The name of the layer shown to the user when exposed via the tree view UI. |
+| `opacity` | number | `1` | Default opacity of the layer values 0 to 1. |
+| `toggleable` | boolean | `true` | Allow users to toggle the layer on and off when using the layer tree. |
+| `viewer` | Cesium.Viewer | `null` | A reference to a Cesium viewer object, if supplied the layer will be added to the map by default, otherwise the layer can be added at a later time. |
+| `visible` | boolean | `true` | Default visibility of the layer on the map. |
 
-### GeoJSON Layer
+**Methods**
+| Method | Description |
+| --- | --- |
+| show |
+| hide |
+| toggle |
+|
+
+### GeoJSON Layer (extends Layer)
 
 `import { GeojsonLayer } from "@usace/groundwork-geo"`
 
-**Options**
-| Option | Default Value | Description |
-| --- | --- | --- |
-| `Layer.options` | | All options from the base Layer type above. |
-| `options` | `{}` | Options object provided to the lower level Cesium layer object. |
-| `options.clampToGround` | `true` | 
+**new GeojsonLayer(options)**
+| Name | Type | Default | Description |
+| --- | --- | --- | --- |
+| `...Layer.options` | | | All options from the base Layer type above. |
+| `options` | object | `{}` | Options object provided to the lower level Cesium layer object. |
+| `options.clampToGround` | boolean | `true` | Make the GeoJSON geometry follow the terrain |
 
 **Usage** 
 ```
