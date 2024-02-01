@@ -1,6 +1,6 @@
 ## `component` Search [</>](https://github.com/USACE/groundwork-geo/blob/main/lib/components/Search.jsx)
 
-Search is a cross between a "tool" and a "base component", but since it's so configurable, I've added it in the Components section.
+Search is a cross between a "tool" and a "base component", but since it doesn't do anything until you wire up your own search logic, I've added it in the Components section.
 
 Use Search to allow a user to query basically anything, the component handles user input, calling a search function, and rendering results in a list. You provide the actual smarts.
 

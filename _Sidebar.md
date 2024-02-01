@@ -18,8 +18,6 @@ Toolbar Stuff
 Sidebar Stuff
 
 - [[Sidebar]]
-- [[Nav]]
-- [[NavItem]]
 - [[Panel]]
 - [[Treeview]]
 
