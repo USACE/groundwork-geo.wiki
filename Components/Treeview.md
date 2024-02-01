@@ -12,6 +12,8 @@ There is definitely opportunity for creating a more complex treeview, this is de
 | ------ | ------ | ------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | `data` | [Node] | `[]`    | Array of Nodes that can include [[Layer]]s, [[LayerGroup]]s, or custom Nodes for your use case. See below for the Node spec. |
 
+### Tree Node
+
 Each Node of the tree is an object that has to have the following attributes:
 
 | Name       | Type             | Description                                                                  |
