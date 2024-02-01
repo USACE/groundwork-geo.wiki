@@ -1,4 +1,4 @@
-## `component` ComponentName <span align="right">[source](https://github.com/USACE/groundwork-geo/blob/main/lib/components/ComponentName.jsx)</span>
+## `component` ComponentName [</>](https://github.com/USACE/groundwork-geo/blob/main/lib/components/ComponentName.jsx)
 
 ComponentName does...
 

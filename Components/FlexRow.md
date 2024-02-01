@@ -1,4 +1,4 @@
-## `component` FlexRow [source](https://github.com/USACE/groundwork-geo/blob/main/lib/components/layout/FlexRow.jsx)
+## `component` FlexRow [</>](https://github.com/USACE/groundwork-geo/blob/main/lib/components/layout/FlexRow.jsx)
 
 FlexRow adds an absolutely positioned div that is set to the full width of it's container. Content is center aligned vertically and set to `space-between` horizontally.
 
