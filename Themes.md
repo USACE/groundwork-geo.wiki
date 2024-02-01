@@ -1,5 +1,3 @@
-## Themes
-
 Groundwork Geo is themeable, right now there is a default theme provided, you can override the theme by building your own theme object and passing it to the [[MapLayout]] component.
 
 Themes follow the following schema, this is the default theme:
