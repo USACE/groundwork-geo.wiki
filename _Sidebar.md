@@ -1,7 +1,4 @@
-- [[Classes|Classes]]
-- [[Exports|Exports]]
-- [[MapLayout|MapLayout]]
-- Classes
+## Classes
   - [[GeojsonLayer|GeojsonLayer]]
   - [[Layer|Layer]]
   - [[XYZTileLayer|XYZTileLayer]]
