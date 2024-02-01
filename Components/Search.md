@@ -1,4 +1,4 @@
-## `component` Search [</>](https://github.com/USACE/groundwork-geo/blob/main/lib/components/toolbar/Search.jsx)
+## `component` Search [</>](https://github.com/USACE/groundwork-geo/blob/main/lib/components/Search.jsx)
 
 Search is a cross between a "tool" and a "base component", but since it's so configurable, I've added it in the Components section.
 
