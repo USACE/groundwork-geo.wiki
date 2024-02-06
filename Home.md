@@ -22,6 +22,7 @@ function App() {
     <div style={{ width: "100vh", height: "100vh", position: "relative" }}>
       <MapLayout>
         <Globe
+          onMount={handleGlobeMount}
           initialPosition={{
             lon: -94.566709,
             lat: 39.08714,
