@@ -1,4 +1,4 @@
-Groundwork-Geo is a collection of React components that will allow you to embed a Cesium JS based map into your application.  
+Groundwork-Geo is a collection of React components that will allow you to embed a Cesium JS based map into your application.  These docs cover using the library, an example application is hosted on the [gh-pages](https://usace.github.io/groundwork-geo/) site for this repo, see the source here: [https://github.com/USACE/groundwork-geo/tree/main/src](https://github.com/USACE/groundwork-geo/tree/main/src)
 
 ## Getting Started
 
