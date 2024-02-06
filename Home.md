@@ -19,7 +19,7 @@ function App() {
   };
 
   return (
-    <div style={{ width: "100vh", height: "100vh", position: "relative">
+    <div style={{ width: "100vh", height: "100vh", position: "relative" }}>
       <MapLayout>
         <Globe
           initialPosition={{
